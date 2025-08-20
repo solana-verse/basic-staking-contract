@@ -12,7 +12,8 @@ basic_staking_program = "D8mmAzhwSdT9uwBULz5bhiLTWdaHtS7HhGvnT2BNV9ox"
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+# cluster = "devnet"
+cluster = "http://127.0.0.1:8899"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
